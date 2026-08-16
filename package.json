@@ -1,0 +1,40 @@
+{
+  "name": "dsh-plugin-manager",
+  "version": "0.2.0",
+  "description": "GUI in the DSH settings panel: toggle/delete MCP servers, browse and trash skills, stop/enable/delete installed plugins, list built-in plugin packages — hot-applied without restart.",
+  "license": "MIT",
+  "author": "ftima-w",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ftima-w/dsh-plugin-manager.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ftima-w/dsh-plugin-manager/issues"
+  },
+  "homepage": "https://github.com/ftima-w/dsh-plugin-manager#readme",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-client-runtime": "*",
+    "@deepseek-ai/dsh-client-locale": "*",
+    "@deepseek-ai/dsh-client-ui-settings": "*"
+  }
+}
