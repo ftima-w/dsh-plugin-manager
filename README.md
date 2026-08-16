@@ -60,9 +60,9 @@
 
 > 管理页位于 **DSH 设置面板 → 「插件管理」**,三个标签页:
 
-| MCP 服务 | Skills | 内置插件包 |
-|---|---|---|
-| ![MCP 服务页](docs/screenshots/manager.png) | ![Skills 页](docs/screenshots/manager-skills.png) | ![内置插件包页](docs/screenshots/manager-plugins.png) |
+| MCP 服务 | Skills | 已装插件 |内置插件包 |
+|---|---|---|---|
+| ![MCP 服务页](docs/screenshots/manager.png) | ![Skills 页](docs/screenshots/manager-skills.png) | ![已装插件页](docs/screenshots/image.png) | ![内置插件包页](docs/screenshots/manager-plugins.png) |
 
 ---
 
